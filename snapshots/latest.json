@@ -1,10 +1,10 @@
 {
   "report_time": {
-    "iso": "2026-11-28T22:57:01Z",
-    "unix": 1795906621.61,
+    "iso": "2026-11-28T23:27:01Z",
+    "unix": 1795908421.62,
     "date_dmy": "28-11-2026",
-    "time_hm": "22:57",
-    "version": "YCV-WX-MAM-HOLZ-28-11-FJ"
+    "time_hm": "23:27",
+    "version": "YCV-WX-MAM-HOLZ-28-11-GO"
   },
   "outdoor": {
     "temperature_c": -1.9,
@@ -24,7 +24,7 @@
     "var_from": null,
     "var_to": null,
     "analysis_window_min": 30,
-    "sample_count": 27
+    "sample_count": 43
   },
   "rain": {
     "event_mm": 0.0,
