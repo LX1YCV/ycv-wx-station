@@ -1,10 +1,10 @@
 {
   "report_time": {
-    "iso": "2026-12-03T01:57:03Z",
-    "unix": 1796263023.53,
+    "iso": "2026-12-03T02:27:03Z",
+    "unix": 1796264823.54,
     "date_dmy": "03-12-2026",
-    "time_hm": "01:57",
-    "version": "YCV-WX-MAM-HOLZ-03-12-GX"
+    "time_hm": "02:27",
+    "version": "YCV-WX-MAM-HOLZ-03-12-IC"
   },
   "outdoor": {
     "temperature_c": 3.8,
@@ -24,13 +24,13 @@
     "var_from": null,
     "var_to": null,
     "analysis_window_min": 30,
-    "sample_count": 47
+    "sample_count": 51
   },
   "rain": {
-    "event_mm": 0.6,
+    "event_mm": 0.2,
     "daily_mm": 1.7,
-    "total_mm": 1.2,
-    "rate_mm_per_h": 0.8
+    "total_mm": 0.0,
+    "rate_mm_per_h": 0.4
   },
   "atmosphere": {
     "pressure_abs_hpa": 995,
