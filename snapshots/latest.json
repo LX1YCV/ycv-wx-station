@@ -1,10 +1,10 @@
 {
   "report_time": {
-    "iso": "2026-12-02T23:57:03Z",
-    "unix": 1796255823.5,
-    "date_dmy": "02-12-2026",
-    "time_hm": "23:57",
-    "version": "YCV-WX-MAM-HOLZ-02-12-CD"
+    "iso": "2026-12-03T00:27:03Z",
+    "unix": 1796257623.51,
+    "date_dmy": "03-12-2026",
+    "time_hm": "00:27",
+    "version": "YCV-WX-MAM-HOLZ-03-12-DI"
   },
   "outdoor": {
     "temperature_c": 3.6,
@@ -24,13 +24,13 @@
     "var_from": null,
     "var_to": null,
     "analysis_window_min": 30,
-    "sample_count": 53
+    "sample_count": 56
   },
   "rain": {
     "event_mm": 0.4,
-    "daily_mm": 0.4,
-    "total_mm": 0.4,
-    "rate_mm_per_h": 0.4
+    "daily_mm": 0.6,
+    "total_mm": 0.2,
+    "rate_mm_per_h": 0.6
   },
   "atmosphere": {
     "pressure_abs_hpa": 995,
@@ -40,7 +40,7 @@
   },
   "battery_pct": 100,
   "visibility": {
-    "visibility_m": 2240,
+    "visibility_m": 2120,
     "visibility_source": "Open-Meteo API"
   }
 }
