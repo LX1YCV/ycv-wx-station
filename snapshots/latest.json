@@ -1,30 +1,30 @@
 {
   "report_time": {
-    "iso": "2026-12-04T23:57:04Z",
-    "unix": 1796428624.43,
-    "date_dmy": "04-12-2026",
-    "time_hm": "23:57",
-    "version": "YCV-WX-MAM-HOLZ-04-12-MJ"
+    "iso": "2026-12-05T00:27:04Z",
+    "unix": 1796430424.44,
+    "date_dmy": "05-12-2026",
+    "time_hm": "00:27",
+    "version": "YCV-WX-MAM-HOLZ-05-12-NN"
   },
   "outdoor": {
-    "temperature_c": 3.3,
+    "temperature_c": 3.2,
     "humidity_pct": 94,
-    "feels_like_c": 2.2,
-    "heat_index_c": 3.3
+    "feels_like_c": 2.1,
+    "heat_index_c": 3.2
   },
   "wind": {
     "direction_code": "N",
     "direction_full": "North",
     "current_direction": "CALM",
-    "current_speed_kmh": 0,
-    "gust_kmh": 3,
-    "avg_speed_kmh": 0.2,
-    "max_speed_kmh": 2.8,
+    "current_speed_kmh": 1,
+    "gust_kmh": 0,
+    "avg_speed_kmh": 0.8,
+    "max_speed_kmh": 2.4,
     "variable": false,
     "var_from": null,
     "var_to": null,
     "analysis_window_min": 30,
-    "sample_count": 54
+    "sample_count": 37
   },
   "rain": {
     "event_mm": 0.0,
@@ -34,7 +34,7 @@
   },
   "atmosphere": {
     "pressure_abs_hpa": 997,
-    "pressure_qnh_hpa": 1030.9,
+    "pressure_qnh_hpa": 1031.0,
     "uv_index": 0,
     "light_klux": 0.0
   },
