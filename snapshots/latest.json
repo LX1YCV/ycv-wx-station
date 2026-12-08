@@ -1,16 +1,16 @@
 {
   "report_time": {
-    "iso": "2026-12-08T03:57:05Z",
-    "unix": 1796702225.91,
+    "iso": "2026-12-08T04:27:05Z",
+    "unix": 1796704025.92,
     "date_dmy": "08-12-2026",
-    "time_hm": "03:57",
-    "version": "YCV-WX-MAM-HOLZ-08-12-LE"
+    "time_hm": "04:27",
+    "version": "YCV-WX-MAM-HOLZ-08-12-MJ"
   },
   "outdoor": {
-    "temperature_c": -3.7,
+    "temperature_c": -3.8,
     "humidity_pct": 96,
-    "feels_like_c": -5.8,
-    "heat_index_c": -3.7
+    "feels_like_c": -5.9,
+    "heat_index_c": -3.8
   },
   "wind": {
     "direction_code": null,
@@ -24,7 +24,7 @@
     "var_from": null,
     "var_to": null,
     "analysis_window_min": 30,
-    "sample_count": 52
+    "sample_count": 54
   },
   "rain": {
     "event_mm": 0.0,
