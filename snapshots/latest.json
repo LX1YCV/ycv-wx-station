@@ -1,46 +1,46 @@
 {
   "report_time": {
-    "iso": "2026-12-10T16:27:07Z",
-    "unix": 1796920027.08,
+    "iso": "2026-12-10T16:57:07Z",
+    "unix": 1796921827.09,
     "date_dmy": "10-12-2026",
-    "time_hm": "16:27",
-    "version": "YCV-WX-MAM-HOLZ-10-12-ZD"
+    "time_hm": "16:57",
+    "version": "YCV-WX-MAM-HOLZ-10-12-AI"
   },
   "outdoor": {
-    "temperature_c": 9.0,
-    "humidity_pct": 95,
+    "temperature_c": 8.8,
+    "humidity_pct": 94,
     "feels_like_c": 8.4,
-    "heat_index_c": 9.0
+    "heat_index_c": 8.8
   },
   "wind": {
-    "direction_code": "V SW-ENE",
-    "direction_full": "VARIABLE South-West AND East North-East",
-    "current_direction": "NNW",
-    "current_speed_kmh": 4,
-    "gust_kmh": 10,
-    "avg_speed_kmh": 4.7,
-    "max_speed_kmh": 10.2,
+    "direction_code": "V SSE-E",
+    "direction_full": "VARIABLE South South-East AND East",
+    "current_direction": "N",
+    "current_speed_kmh": 2,
+    "gust_kmh": 7,
+    "avg_speed_kmh": 4.5,
+    "max_speed_kmh": 12.2,
     "variable": true,
-    "var_from": "SW",
-    "var_to": "ENE",
+    "var_from": "SSE",
+    "var_to": "E",
     "analysis_window_min": 30,
-    "sample_count": 98
+    "sample_count": 101
   },
   "rain": {
     "event_mm": 0.8,
     "daily_mm": 3.4,
-    "total_mm": 0.8,
+    "total_mm": 0.0,
     "rate_mm_per_h": 0.0
   },
   "atmosphere": {
     "pressure_abs_hpa": 970,
-    "pressure_qnh_hpa": 1002.3,
+    "pressure_qnh_hpa": 1002.4,
     "uv_index": 0,
     "light_klux": 0.0
   },
   "battery_pct": 100,
   "visibility": {
-    "visibility_m": 4160,
+    "visibility_m": 2460,
     "visibility_source": "Open-Meteo API"
   }
 }
