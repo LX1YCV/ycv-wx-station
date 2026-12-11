@@ -1,30 +1,30 @@
 {
   "report_time": {
-    "iso": "2026-12-11T13:57:07Z",
-    "unix": 1796997427.51,
+    "iso": "2026-12-11T14:27:07Z",
+    "unix": 1796999227.52,
     "date_dmy": "11-12-2026",
-    "time_hm": "13:57",
-    "version": "YCV-WX-MAM-HOLZ-11-12-YH"
+    "time_hm": "14:27",
+    "version": "YCV-WX-MAM-HOLZ-11-12-ZM"
   },
   "outdoor": {
-    "temperature_c": 5.1,
-    "humidity_pct": 81,
-    "feels_like_c": 3.4,
-    "heat_index_c": 5.1
+    "temperature_c": 5.0,
+    "humidity_pct": 82,
+    "feels_like_c": 2.9,
+    "heat_index_c": 5.0
   },
   "wind": {
-    "direction_code": "V S-ENE",
-    "direction_full": "VARIABLE South AND East North-East",
-    "current_direction": "NE",
-    "current_speed_kmh": 4,
-    "gust_kmh": 2,
+    "direction_code": "V SSW-NE",
+    "direction_full": "VARIABLE South South-West AND North-East",
+    "current_direction": "WSW",
+    "current_speed_kmh": 7,
+    "gust_kmh": 3,
     "avg_speed_kmh": 2.8,
-    "max_speed_kmh": 9.0,
+    "max_speed_kmh": 7.6,
     "variable": true,
-    "var_from": "S",
-    "var_to": "ENE",
+    "var_from": "SSW",
+    "var_to": "NE",
     "analysis_window_min": 30,
-    "sample_count": 103
+    "sample_count": 96
   },
   "rain": {
     "event_mm": 0.0,
@@ -35,8 +35,8 @@
   "atmosphere": {
     "pressure_abs_hpa": 979,
     "pressure_qnh_hpa": 1012.1,
-    "uv_index": 1,
-    "light_klux": 6.05
+    "uv_index": 0,
+    "light_klux": 4.35
   },
   "battery_pct": 100,
   "visibility": {
