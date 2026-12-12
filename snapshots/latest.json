@@ -1,30 +1,30 @@
 {
   "report_time": {
-    "iso": "2026-12-12T18:27:08Z",
-    "unix": 1797100028.05,
+    "iso": "2026-12-12T18:57:08Z",
+    "unix": 1797101828.06,
     "date_dmy": "12-12-2026",
-    "time_hm": "18:27",
-    "version": "YCV-WX-MAM-HOLZ-12-12-OC"
+    "time_hm": "18:57",
+    "version": "YCV-WX-MAM-HOLZ-12-12-PH"
   },
   "outdoor": {
-    "temperature_c": 1.8,
-    "humidity_pct": 84,
-    "feels_like_c": 0.2,
-    "heat_index_c": 1.8
+    "temperature_c": 1.9,
+    "humidity_pct": 85,
+    "feels_like_c": 0.5,
+    "heat_index_c": 1.9
   },
   "wind": {
-    "direction_code": "N",
-    "direction_full": "North",
-    "current_direction": "N",
-    "current_speed_kmh": 1,
-    "gust_kmh": 3,
-    "avg_speed_kmh": 0.5,
-    "max_speed_kmh": 2.4,
-    "variable": false,
-    "var_from": null,
-    "var_to": null,
+    "direction_code": "V NNW-SE",
+    "direction_full": "VARIABLE North North-West AND South-East",
+    "current_direction": "CALM",
+    "current_speed_kmh": 2,
+    "gust_kmh": 0,
+    "avg_speed_kmh": 1.2,
+    "max_speed_kmh": 5.0,
+    "variable": true,
+    "var_from": "NNW",
+    "var_to": "SE",
     "analysis_window_min": 30,
-    "sample_count": 34
+    "sample_count": 74
   },
   "rain": {
     "event_mm": 0.0,
