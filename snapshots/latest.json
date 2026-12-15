@@ -1,10 +1,10 @@
 {
   "report_time": {
-    "iso": "2026-12-15T05:57:09Z",
-    "unix": 1797314229.25,
+    "iso": "2026-12-15T06:27:09Z",
+    "unix": 1797316029.26,
     "date_dmy": "15-12-2026",
-    "time_hm": "05:57",
-    "version": "YCV-WX-MAM-HOLZ-15-12-ZT"
+    "time_hm": "06:27",
+    "version": "YCV-WX-MAM-HOLZ-15-12-AY"
   },
   "outdoor": {
     "temperature_c": 8.0,
@@ -13,18 +13,18 @@
     "heat_index_c": 8.0
   },
   "wind": {
-    "direction_code": "NE",
-    "direction_full": "North-East",
+    "direction_code": null,
+    "direction_full": null,
     "current_direction": "CALM",
     "current_speed_kmh": 3,
-    "gust_kmh": 3,
-    "avg_speed_kmh": 0.8,
+    "gust_kmh": 0,
+    "avg_speed_kmh": 3.0,
     "max_speed_kmh": 3.0,
     "variable": false,
     "var_from": null,
     "var_to": null,
     "analysis_window_min": 30,
-    "sample_count": 38
+    "sample_count": 58
   },
   "rain": {
     "event_mm": 0.0,
@@ -40,7 +40,7 @@
   },
   "battery_pct": 100,
   "visibility": {
-    "visibility_m": 160,
+    "visibility_m": 140,
     "visibility_source": "Open-Meteo API"
   }
 }
