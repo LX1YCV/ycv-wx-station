@@ -1,10 +1,10 @@
 {
   "report_time": {
-    "iso": "2026-12-25T12:57:14Z",
-    "unix": 1798203434.23,
+    "iso": "2026-12-25T13:27:14Z",
+    "unix": 1798205234.24,
     "date_dmy": "25-12-2026",
-    "time_hm": "12:57",
-    "version": "YCV-WX-MAM-HOLZ-25-12-PM"
+    "time_hm": "13:27",
+    "version": "YCV-WX-MAM-HOLZ-25-12-QR"
   },
   "outdoor": {
     "temperature_c": 9.5,
@@ -17,14 +17,14 @@
     "direction_full": "VARIABLE South South-West AND North",
     "current_direction": "CALM",
     "current_speed_kmh": 0,
-    "gust_kmh": 3,
-    "avg_speed_kmh": 1.2,
-    "max_speed_kmh": 5.6,
+    "gust_kmh": 5,
+    "avg_speed_kmh": 2.0,
+    "max_speed_kmh": 6.4,
     "variable": true,
     "var_from": "SSW",
     "var_to": "N",
     "analysis_window_min": 30,
-    "sample_count": 80
+    "sample_count": 90
   },
   "rain": {
     "event_mm": 0.0,
@@ -36,7 +36,7 @@
     "pressure_abs_hpa": 992,
     "pressure_qnh_hpa": 1025.0,
     "uv_index": 0,
-    "light_klux": 3.75
+    "light_klux": 3.77
   },
   "battery_pct": 100,
   "visibility": {
