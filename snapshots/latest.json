@@ -1,10 +1,10 @@
 {
   "report_time": {
-    "iso": "2026-12-25T22:57:14Z",
-    "unix": 1798239434.43,
+    "iso": "2026-12-25T23:27:14Z",
+    "unix": 1798241234.44,
     "date_dmy": "25-12-2026",
-    "time_hm": "22:57",
-    "version": "YCV-WX-MAM-HOLZ-25-12-NG"
+    "time_hm": "23:27",
+    "version": "YCV-WX-MAM-HOLZ-25-12-OL"
   },
   "outdoor": {
     "temperature_c": 8.1,
@@ -15,16 +15,16 @@
   "wind": {
     "direction_code": "NNW",
     "direction_full": "North North-West",
-    "current_direction": "CALM",
+    "current_direction": "NW",
     "current_speed_kmh": 0,
-    "gust_kmh": 3,
-    "avg_speed_kmh": 0.4,
-    "max_speed_kmh": 3.6,
+    "gust_kmh": 1,
+    "avg_speed_kmh": 0.8,
+    "max_speed_kmh": 4.4,
     "variable": false,
     "var_from": null,
     "var_to": null,
     "analysis_window_min": 30,
-    "sample_count": 58
+    "sample_count": 47
   },
   "rain": {
     "event_mm": 0.0,
