@@ -1,0 +1,46 @@
+{
+  "report_time": {
+    "iso": "2026-12-31T17:57:17Z",
+    "unix": 1798739837.29,
+    "date_dmy": "31-12-2026",
+    "time_hm": "17:57",
+    "version": "YCV-WX-MAM-HOLZ-31-12-GB"
+  },
+  "outdoor": {
+    "temperature_c": 3.2,
+    "humidity_pct": 94,
+    "feels_like_c": 1.2,
+    "heat_index_c": 3.2
+  },
+  "wind": {
+    "direction_code": "V S-ESE",
+    "direction_full": "VARIABLE South AND East South-East",
+    "current_direction": "NE",
+    "current_speed_kmh": 5,
+    "gust_kmh": 11,
+    "avg_speed_kmh": 3.5,
+    "max_speed_kmh": 13.2,
+    "variable": true,
+    "var_from": "S",
+    "var_to": "ESE",
+    "analysis_window_min": 30,
+    "sample_count": 105
+  },
+  "rain": {
+    "event_mm": 1.4,
+    "daily_mm": 15.4,
+    "total_mm": 4.7,
+    "rate_mm_per_h": 0.8
+  },
+  "atmosphere": {
+    "pressure_abs_hpa": 965,
+    "pressure_qnh_hpa": 997.9,
+    "uv_index": 0,
+    "light_klux": 0.0
+  },
+  "battery_pct": 100,
+  "visibility": {
+    "visibility_m": 11160,
+    "visibility_source": "Open-Meteo API"
+  }
+}
